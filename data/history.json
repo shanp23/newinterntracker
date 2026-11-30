@@ -372,6 +372,13 @@
    "seed_first_post": "2025-10-13",
    "seeded": true
   },
+  "Sereact": {
+   "grad": "Not specified",
+   "location": "Stuttgart Schockenriedstr. 17",
+   "observed_first_post": "2026-11-30",
+   "role_hint": "R&D Intern \u2013 Humanoid Robotics & Physical AI",
+   "seeded": false
+  },
   "ServiceNow": {
    "location": "Remote \u2014 US",
    "role_hint": "AI Product Marketing Intern",
