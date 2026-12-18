@@ -10,7 +10,7 @@ screened so that **no coding, programming language, or software-engineering skil
 Data tools (Tableau, Power BI, Alteryx, etc.) only appear when the posting says they're
 *preferred / a plus / not required / trained on the job*.
 
-**5 open roles · 5750 companies tracked · updated Dec 18, 2026 at 10:15 UTC**
+**5 open roles · 5759 companies tracked · updated Dec 18, 2026 at 17:17 UTC**
 
 ⭐ **Star this repo** to save it — the tables below rebuild themselves every 4 hours.
 
@@ -127,7 +127,7 @@ _No qualifying postings are live right now. The engine re-checks every 4 hours �
 
 | Company | Role | Location | Cycle | Graduation Requirement | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| Ancestry | AI Discovery Co-Op - Agentic Personalization | Remote | Not stated (verify) | Not specified | Dec 10, 2026 | [Apply](https://ancestry.wd501.myworkdayjobs.com/en-US/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511) |
+| Ancestry | AI Discovery Co-Op - Agentic Personalization | Remote | Not stated (verify) | Not specified | Dec 11, 2026 | [Apply](https://ancestry.wd501.myworkdayjobs.com/en-US/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511) |
 | Rescale | Intern - Agentic AI Solutions | Remote (United States) | Spring 2027 | What we’re looking for: - Graduating in Spring 2027 with the goal of startin | Dec 04, 2026 | [Apply](https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3) |
 | Sereact | R&D Intern – Humanoid Robotics & Physical AI | Stuttgart Schockenriedstr. 17 | Not stated (verify) | Not specified | Nov 30, 2026 | [Apply](https://jobs.ashbyhq.com/sereact/66e3b240-9f1d-4ab1-8911-297df65cb5b8) |
 | Julius AI | Investment Banking - AI Research (MBA Intern) | Remote | Not stated (verify) | Not specified | Oct 21, 2026 | [Apply](https://jobs.ashbyhq.com/julius/8e228c39-4a79-4202-bdbf-dddb703693cc) |
@@ -174,4 +174,4 @@ this page through GitHub Actions **every 4 hours**.
 Adding a company takes one line in [`companies.csv`](companies.csv) — see
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
-*Engine (last run): 5,750 companies polled across 11 job platforms · 56% fetch success · completed in 88s.*
+*Engine (last run): 5,759 companies polled across 11 job platforms · 56% fetch success · completed in 86s.*
