@@ -10,7 +10,7 @@ screened so that **no coding, programming language, or software-engineering skil
 Data tools (Tableau, Power BI, Alteryx, etc.) only appear when the posting says they're
 *preferred / a plus / not required / trained on the job*.
 
-**6 open roles · 5771 companies tracked · updated Dec 20, 2026 at 03:24 UTC**
+**5 open roles · 5771 companies tracked · updated Dec 20, 2026 at 09:52 UTC**
 
 ⭐ **Star this repo** to save it — the tables below rebuild themselves every 4 hours.
 
@@ -103,7 +103,7 @@ _No qualifying postings are live right now. The engine re-checks every 4 hours �
 | Kognitos | Marketing Intern (AI-Native) | San Jose - HQ | Aug 26, 2026 | ~Aug 26 | ⏳ waiting | Not specified |
 | Acumatica | AI & Automation Intern, Office of the CFO | Bellevue, WA, us (Remote) | Sep 01, 2026 | ~Sep 01 | ⏳ waiting | Not specified |
 | Revvity | Product Manager Intern - AI Finance Automation | CAD Remote – ON | Sep 02, 2026 | ~Sep 02 | ⏳ waiting | Not specified |
-| Ancestry | Applied AI Science Co-op - Embedding models and Personalization | Remote | Sep 03, 2026 | ~Sep 03 | ✅ live now | Not specified |
+| Ancestry | Applied AI Science Co-op - Embedding models and Personalization | Remote | Sep 03, 2026 | ~Sep 03 | ⏳ waiting | Not specified |
 | NewsBreak | New Market Launch Intern (MBA), Nearby AI | Bellevue, Washington, United States; Mountain View, California, United States; New York, New York, United States; Remote | Sep 03, 2026 | ~Sep 03 | ⏳ waiting | Not specified |
 | ONE Finance | AI Research, Intern | United States (Remote) | Sep 08, 2026 | ~Sep 08 | ⏳ waiting | YOU BRING - Pursuing a Bachelor’s Degree: You’re a current student expected to graduate in the Fall 2027/Spring of 2028 … |
 | Amgen | Undergrad Intern – Digital Product – Technology, AI & Data (Summer 2027) | United States - Remote | Sep 14, 2026 | ~Sep 14 | ⏳ waiting | Not specified |
@@ -127,7 +127,6 @@ _No qualifying postings are live right now. The engine re-checks every 4 hours �
 
 | Company | Role | Location | Cycle | Graduation Requirement | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| Ancestry | AI Discovery Co-Op - Agentic Personalization | Remote | Not stated (verify) | Not specified | Dec 10, 2026 | [Apply](https://ancestry.wd501.myworkdayjobs.com/en-US/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511) |
 | Rescale | Intern - Agentic AI Solutions | Remote (United States) | Spring 2027 | What we’re looking for: - Graduating in Spring 2027 with the goal of startin | Dec 04, 2026 | [Apply](https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3) |
 | OpenSesame | AI Internship - Summer 2027 | Remote | Summer 2027 | Not specified | Dec 01, 2026 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8435502?gh_jid=8435502) |
 | Sereact | R&D Intern – Humanoid Robotics & Physical AI | Stuttgart Schockenriedstr. 17 | Not stated (verify) | Not specified | Nov 30, 2026 | [Apply](https://jobs.ashbyhq.com/sereact/66e3b240-9f1d-4ab1-8911-297df65cb5b8) |
@@ -175,4 +174,4 @@ this page through GitHub Actions **every 4 hours**.
 Adding a company takes one line in [`companies.csv`](companies.csv) — see
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
-*Engine (last run): 5,771 companies polled across 11 job platforms · 57% fetch success · completed in 76s.*
+*Engine (last run): 5,771 companies polled across 11 job platforms · 58% fetch success · completed in 74s.*
