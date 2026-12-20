@@ -10,7 +10,7 @@ screened so that **no coding, programming language, or software-engineering skil
 Data tools (Tableau, Power BI, Alteryx, etc.) only appear when the posting says they're
 *preferred / a plus / not required / trained on the job*.
 
-**5 open roles · 5771 companies tracked · updated Dec 20, 2026 at 09:52 UTC**
+**5 open roles · 5772 companies tracked · updated Dec 20, 2026 at 16:43 UTC**
 
 ⭐ **Star this repo** to save it — the tables below rebuild themselves every 4 hours.
 
@@ -174,4 +174,4 @@ this page through GitHub Actions **every 4 hours**.
 Adding a company takes one line in [`companies.csv`](companies.csv) — see
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
-*Engine (last run): 5,771 companies polled across 11 job platforms · 58% fetch success · completed in 74s.*
+*Engine (last run): 5,772 companies polled across 11 job platforms · 59% fetch success · completed in 81s.*
