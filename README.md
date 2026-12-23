@@ -10,7 +10,7 @@ screened so that **no coding, programming language, or software-engineering skil
 Data tools (Tableau, Power BI, Alteryx, etc.) only appear when the posting says they're
 *preferred / a plus / not required / trained on the job*.
 
-**6 open roles · 5786 companies tracked · updated Dec 23, 2026 at 15:27 UTC**
+**6 open roles · 5794 companies tracked · updated Dec 23, 2026 at 21:00 UTC**
 
 ⭐ **Star this repo** to save it — the tables below rebuild themselves every 4 hours.
 
@@ -67,7 +67,9 @@ watching — companies trend earlier every year.*
 
 ## 📍 Table 2 — Active Now: AI Internships in Raleigh–Durham
 
-_No qualifying postings are live right now. The engine re-checks every 4 hours — watch the Drop Radar below for what's coming._
+| Company | Role | Location | Cycle | Graduation Requirement | Posted | Apply |
+| --- | --- | --- | --- | --- | --- | --- |
+| Advance Auto Parts | IT & AI Operations Intern | Raleigh, NC | Not stated (verify) | Not specified | Dec 23, 2026 | [Apply](https://advanceauto.wd5.myworkdayjobs.com/en-US/advanceexternalcareers/job/Raleigh-NC/IT---AI-Operations-Intern_R-0624726) |
 
 
 ## 🌐 Table 3 — Drop Radar: US-Remote AI Internships
@@ -114,7 +116,7 @@ _No qualifying postings are live right now. The engine re-checks every 4 hours �
 | DriveWealth | AI Consulting Associate Program (AI CAP) Brokerage Intern - Summer 2027 | Chicago | Oct 20, 2026 | ~Oct 20 | ⏳ waiting | Must have an expected graduation date from December 2027 to December 2028 |
 | Julius AI | Investment Banking - AI Research (MBA Intern) | Remote | Oct 21, 2026 | ~Oct 21 | ✅ live now | Not specified |
 | OpenArt AI | Early Adopter & Product Builder Intern, Creative AI | San Carlos, California, USA | Oct 22, 2026 | ~Oct 22 | ⏳ waiting | Not specified |
-| OpenSesame | AI Product Builder Intern | Remote | Oct 22, 2026 | ~Oct 22 | ✅ live now | Not specified |
+| OpenSesame | AI Product Builder Intern | Remote | Oct 22, 2026 | ~Oct 22 | ⏳ waiting | Not specified |
 | EQT Corporation | AI Intern | Remote | Oct 27, 2026 | ~Oct 27 | ⏳ waiting | Not specified |
 | Centene | AI Design Systems Intern (Master's - Summer 2027) | Remote-MO | Oct 28, 2026 | ~Oct 28 | ⏳ waiting | Not specified |
 | CareSource | 2027 Summer Internship Program - AI Intern | Remote | Oct 29, 2026 | ~Oct 29 | ⏳ waiting | Not specified |
@@ -129,7 +131,6 @@ _No qualifying postings are live right now. The engine re-checks every 4 hours �
 | --- | --- | --- | --- | --- | --- | --- |
 | Ancestry | AI Discovery Co-Op - Agentic Personalization | Remote | Not stated (verify) | Not specified | Dec 10, 2026 | [Apply](https://ancestry.wd501.myworkdayjobs.com/en-US/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511) |
 | Rescale | Intern - Agentic AI Solutions | Remote (United States) | Spring 2027 | What we’re looking for: - Graduating in Spring 2027 with the goal of startin | Dec 04, 2026 | [Apply](https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3) |
-| OpenSesame | AI Internship - Summer 2027 | Remote | Summer 2027 | Not specified | Dec 01, 2026 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8435502?gh_jid=8435502) |
 | Sereact | R&D Intern – Humanoid Robotics & Physical AI | Stuttgart Schockenriedstr. 17 | Not stated (verify) | Not specified | Nov 30, 2026 | [Apply](https://jobs.ashbyhq.com/sereact/66e3b240-9f1d-4ab1-8911-297df65cb5b8) |
 | Julius AI | Investment Banking - AI Research (MBA Intern) | Remote | Not stated (verify) | Not specified | Oct 21, 2026 | [Apply](https://jobs.ashbyhq.com/julius/8e228c39-4a79-4202-bdbf-dddb703693cc) |
 | Nubank | Nu AI Core Summer PhD Research Internship | Palo Alto | Not stated (verify) | Not specified | Oct 19, 2026 | [Apply](https://jobs.ashbyhq.com/nubank/3835ec58-5e5a-4bd4-a076-4a8f89490011) |
@@ -175,4 +176,4 @@ this page through GitHub Actions **every 4 hours**.
 Adding a company takes one line in [`companies.csv`](companies.csv) — see
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
-*Engine (last run): 5,786 companies polled across 11 job platforms · 60% fetch success · completed in 120s.*
+*Engine (last run): 5,794 companies polled across 11 job platforms · 59% fetch success · completed in 123s.*
