@@ -10,7 +10,7 @@ screened so that **no coding, programming language, or software-engineering skil
 Data tools (Tableau, Power BI, Alteryx, etc.) only appear when the posting says they're
 *preferred / a plus / not required / trained on the job*.
 
-**5 open roles · 5799 companies tracked · updated Dec 25, 2026 at 04:22 UTC**
+**5 open roles · 5799 companies tracked · updated Dec 25, 2026 at 15:25 UTC**
 
 ⭐ **Star this repo** to save it — the tables below rebuild themselves every 4 hours.
 
@@ -67,7 +67,9 @@ watching — companies trend earlier every year.*
 
 ## 📍 Table 2 — Active Now: AI Internships in Raleigh–Durham
 
-_No qualifying postings are live right now. The engine re-checks every 4 hours — watch the Drop Radar below for what's coming._
+| Company | Role | Location | Cycle | Graduation Requirement | Posted | Apply |
+| --- | --- | --- | --- | --- | --- | --- |
+| Advance Auto Parts | IT & AI Operations Intern | Raleigh, NC | Not stated (verify) | Not specified | Dec 23, 2026 | [Apply](https://advanceauto.wd5.myworkdayjobs.com/en-US/advanceexternalcareers/job/Raleigh-NC/IT---AI-Operations-Intern_R-0624726) |
 
 
 ## 🌐 Table 3 — Drop Radar: US-Remote AI Internships
@@ -95,7 +97,7 @@ _No qualifying postings are live right now. The engine re-checks every 4 hours �
 | Valsoft | AI Marketer Intern - USA | United States (Remote) | Mar 10, 2026 | ~Mar 10 | ⏳ waiting | Not specified |
 | Oxfam International | Intern, AI and Digital Innovation | Boston, MA, us (Remote) | May 13, 2026 | ~May 13 | ⏳ waiting | Not specified |
 | Sony | Research Intern on Generative and Protective AI for Content Creation | Remote - Michigan | Jun 08, 2026 | ~Jun 08 | ⏳ waiting | Not specified |
-| Campbellsoup | Business Analyst (Co-op), DA&AI | USA - Remote | Jun 12, 2026 | ~Jun 12 | ✅ live now | Not specified |
+| Campbellsoup | Business Analyst (Co-op), DA&AI | USA - Remote | Jun 12, 2026 | ~Jun 12 | ⏳ waiting | Not specified |
 | Point C | Account Management AI Intern | United States - Remote | Jun 25, 2026 | ~Jun 25 | ⏳ waiting | Not specified |
 | SS&C | Healthcare AI & Automation Intern | Remote - Florida, US | Jul 22, 2026 | ~Jul 22 | ⏳ waiting | Not specified |
 | Boston Medical Center | Cybersecurity & AI/Data Governance Intern | Remote | Jul 23, 2026 | ~Jul 23 | ⏳ waiting | Not specified |
@@ -131,7 +133,6 @@ _No qualifying postings are live right now. The engine re-checks every 4 hours �
 | Sereact | R&D Intern – Humanoid Robotics & Physical AI | Stuttgart Schockenriedstr. 17 | Not stated (verify) | Not specified | Nov 30, 2026 | [Apply](https://jobs.ashbyhq.com/sereact/66e3b240-9f1d-4ab1-8911-297df65cb5b8) |
 | Julius AI | Investment Banking - AI Research (MBA Intern) | Remote | Not stated (verify) | Not specified | Oct 21, 2026 | [Apply](https://jobs.ashbyhq.com/julius/8e228c39-4a79-4202-bdbf-dddb703693cc) |
 | Nubank | Nu AI Core Summer PhD Research Internship | Palo Alto | Not stated (verify) | Not specified | Oct 19, 2026 | [Apply](https://jobs.ashbyhq.com/nubank/3835ec58-5e5a-4bd4-a076-4a8f89490011) |
-| Campbellsoup | Business Analyst (Co-op), DA&AI | USA - Remote | Not stated (verify) | Not specified | Jul 05, 2026 | [Apply](https://campbellsoup.wd5.myworkdayjobs.com/en-US/externalcareers_globalsite/job/USA---Remote/Business-Analyst--Co-op---DA-AI_Req-65914) |
 
 
 ---
@@ -174,4 +175,4 @@ this page through GitHub Actions **every 4 hours**.
 Adding a company takes one line in [`companies.csv`](companies.csv) — see
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
-*Engine (last run): 5,799 companies polled across 11 job platforms · 57% fetch success · completed in 70s.*
+*Engine (last run): 5,799 companies polled across 11 job platforms · 57% fetch success · completed in 93s.*
