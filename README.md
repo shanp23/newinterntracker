@@ -10,7 +10,7 @@ screened so that **no coding, programming language, or software-engineering skil
 Data tools (Tableau, Power BI, Alteryx, etc.) only appear when the posting says they're
 *preferred / a plus / not required / trained on the job*.
 
-**7 open roles · 5822 companies tracked · updated Dec 26, 2026 at 14:38 UTC**
+**7 open roles · 5870 companies tracked · updated Dec 26, 2026 at 19:53 UTC**
 
 ⭐ **Star this repo** to save it — the tables below rebuild themselves every 4 hours.
 
@@ -67,9 +67,7 @@ watching — companies trend earlier every year.*
 
 ## 📍 Table 2 — Active Now: AI Internships in Raleigh–Durham
 
-| Company | Role | Location | Cycle | Graduation Requirement | Posted | Apply |
-| --- | --- | --- | --- | --- | --- | --- |
-| Advance Auto Parts | IT & AI Operations Intern | Raleigh, NC | Not stated (verify) | Not specified | Dec 23, 2026 | [Apply](https://advanceauto.wd5.myworkdayjobs.com/en-US/advanceexternalcareers/job/Raleigh-NC/IT---AI-Operations-Intern_R-0624726) |
+_No qualifying postings are live right now. The engine re-checks every 4 hours — watch the Drop Radar below for what's coming._
 
 
 ## 🌐 Table 3 — Drop Radar: US-Remote AI Internships
@@ -123,13 +121,15 @@ watching — companies trend earlier every year.*
 | GE Aerospace | Artificial Intelligence Intern | Remote | Nov 02, 2026 | ~Nov 02 | ⏳ waiting | Not specified |
 | Sereact | R&D Intern – Humanoid Robotics & Physical AI | Stuttgart Schockenriedstr. 17 | Nov 30, 2026 | ~Nov 30 | ✅ live now | Not specified |
 | Rescale | Intern - Agentic AI Solutions | Remote (United States) | Dec 04, 2026 | ~Dec 04 | ✅ live now | What we’re looking for: - Graduating in Spring 2027 with the goal of startin |
+| Endeavour | 2027 Summer BIM & VDC AI Automation Intern | United States (Remote) | Dec 16, 2026 | ~Dec 16 | ✅ live now | Not specified |
 
 
 ## 🌐 Table 4 — Active Now: US-Remote AI Internships
 
 | Company | Role | Location | Cycle | Graduation Requirement | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| Ancestry | AI Discovery Co-Op - Agentic Personalization | Remote | Not stated (verify) | Not specified | Dec 11, 2026 | [Apply](https://ancestry.wd501.myworkdayjobs.com/en-US/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511) |
+| Endeavour | 2027 Summer BIM & VDC AI Automation Intern | United States (Remote) | Summer 2027 | Not specified | Dec 16, 2026 | [Apply](https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009) |
+| Ancestry | AI Discovery Co-Op - Agentic Personalization | Remote | Not stated (verify) | Not specified | Dec 10, 2026 | [Apply](https://ancestry.wd501.myworkdayjobs.com/en-US/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511) |
 | Rescale | Intern - Agentic AI Solutions | Remote (United States) | Spring 2027 | What we’re looking for: - Graduating in Spring 2027 with the goal of startin | Dec 04, 2026 | [Apply](https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3) |
 | OpenSesame | AI Internship - Summer 2027 | Remote | Summer 2027 | Not specified | Dec 01, 2026 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8435502?gh_jid=8435502) |
 | Sereact | R&D Intern – Humanoid Robotics & Physical AI | Stuttgart Schockenriedstr. 17 | Not stated (verify) | Not specified | Nov 30, 2026 | [Apply](https://jobs.ashbyhq.com/sereact/66e3b240-9f1d-4ab1-8911-297df65cb5b8) |
@@ -177,4 +177,4 @@ this page through GitHub Actions **every 4 hours**.
 Adding a company takes one line in [`companies.csv`](companies.csv) — see
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
-*Engine (last run): 5,822 companies polled across 11 job platforms · 60% fetch success · completed in 93s.*
+*Engine (last run): 5,870 companies polled across 11 job platforms · 59% fetch success · completed in 85s.*
