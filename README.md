@@ -10,7 +10,7 @@ screened so that **no coding, programming language, or software-engineering skil
 Data tools (Tableau, Power BI, Alteryx, etc.) only appear when the posting says they're
 *preferred / a plus / not required / trained on the job*.
 
-**8 open roles · 5904 companies tracked · updated Jan 01, 2027 at 12:05 UTC**
+**6 open roles · 5908 companies tracked · updated Jan 01, 2027 at 21:56 UTC**
 
 ⭐ **Star this repo** to save it — the tables below rebuild themselves every 4 hours.
 
@@ -114,7 +114,7 @@ _No qualifying postings are live right now. The engine re-checks every 4 hours �
 | DriveWealth | AI Consulting Associate Program (AI CAP) Brokerage Intern - Summer 2027 | Chicago | Oct 20, 2026 | ~Oct 20 | ⏳ waiting | Must have an expected graduation date from December 2027 to December 2028 |
 | Julius AI | Investment Banking - AI Research (MBA Intern) | Remote | Oct 21, 2026 | ~Oct 21 | ✅ live now | Not specified |
 | OpenArt AI | Early Adopter & Product Builder Intern, Creative AI | San Carlos, California, USA | Oct 22, 2026 | ~Oct 22 | ⏳ waiting | Not specified |
-| OpenSesame | AI Product Builder Intern | Remote | Oct 22, 2026 | ~Oct 22 | ✅ live now | Not specified |
+| OpenSesame | AI Product Builder Intern | Remote | Oct 22, 2026 | ~Oct 22 | ⏳ waiting | Not specified |
 | EQT Corporation | AI Intern | Remote | Oct 27, 2026 | ~Oct 27 | ⏳ waiting | Not specified |
 | Centene | AI Design Systems Intern (Master's - Summer 2027) | Remote-MO | Oct 28, 2026 | ~Oct 28 | ⏳ waiting | Not specified |
 | CareSource | 2027 Summer Internship Program - AI Intern | Remote | Oct 29, 2026 | ~Oct 29 | ⏳ waiting | Not specified |
@@ -122,18 +122,16 @@ _No qualifying postings are live right now. The engine re-checks every 4 hours �
 | Sereact | R&D Intern – Humanoid Robotics & Physical AI | Stuttgart Schockenriedstr. 17 | Nov 30, 2026 | ~Nov 30 | ✅ live now | Not specified |
 | Rescale | Intern - Agentic AI Solutions | Remote (United States) | Dec 04, 2026 | ~Dec 04 | ✅ live now | What we’re looking for: - Graduating in Spring 2027 with the goal of startin |
 | Endeavour | 2027 Summer BIM & VDC AI Automation Intern | United States (Remote) | Dec 16, 2026 | ~Dec 16 | ✅ live now | Not specified |
-| DwyerOmega | Applied AI Intern | Remote - US | Dec 26, 2026 | ~Dec 26 | ✅ live now | Not specified |
+| DwyerOmega | Applied AI Intern | Remote - US | Dec 26, 2026 | ~Dec 26 | ⏳ waiting | Not specified |
 
 
 ## 🌐 Table 4 — Active Now: US-Remote AI Internships
 
 | Company | Role | Location | Cycle | Graduation Requirement | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| DwyerOmega | Applied AI Intern | Remote - US | Not stated (verify) | Not specified | Dec 26, 2026 | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/en-US/DwyerOmega/job/Remote---US/Applied-AI-Intern_JR_1030) |
 | Endeavour | 2027 Summer BIM & VDC AI Automation Intern | United States (Remote) | Summer 2027 | Not specified | Dec 16, 2026 | [Apply](https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009) |
 | Ancestry | AI Discovery Co-Op - Agentic Personalization | Remote | Not stated (verify) | Not specified | Dec 10, 2026 | [Apply](https://ancestry.wd501.myworkdayjobs.com/en-US/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511) |
 | Rescale | Intern - Agentic AI Solutions | Remote (United States) | Spring 2027 | What we’re looking for: - Graduating in Spring 2027 with the goal of startin | Dec 04, 2026 | [Apply](https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3) |
-| OpenSesame | AI Internship - Summer 2027 | Remote | Summer 2027 | Not specified | Dec 01, 2026 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8435502?gh_jid=8435502) |
 | Sereact | R&D Intern – Humanoid Robotics & Physical AI | Stuttgart Schockenriedstr. 17 | Not stated (verify) | Not specified | Nov 30, 2026 | [Apply](https://jobs.ashbyhq.com/sereact/66e3b240-9f1d-4ab1-8911-297df65cb5b8) |
 | Julius AI | Investment Banking - AI Research (MBA Intern) | Remote | Not stated (verify) | Not specified | Oct 21, 2026 | [Apply](https://jobs.ashbyhq.com/julius/8e228c39-4a79-4202-bdbf-dddb703693cc) |
 | Nubank | Nu AI Core Summer PhD Research Internship | Palo Alto | Not stated (verify) | Not specified | Oct 19, 2026 | [Apply](https://jobs.ashbyhq.com/nubank/3835ec58-5e5a-4bd4-a076-4a8f89490011) |
@@ -179,4 +177,4 @@ this page through GitHub Actions **every 4 hours**.
 Adding a company takes one line in [`companies.csv`](companies.csv) — see
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
-*Engine (last run): 5,904 companies polled across 11 job platforms · 58% fetch success · completed in 95s.*
+*Engine (last run): 5,908 companies polled across 11 job platforms · 51% fetch success · completed in 61s.*
